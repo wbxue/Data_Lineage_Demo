@@ -1,0 +1,17 @@
+src_table,tgt_table
+qa.qa_orders_raw,ods.ods_orders
+ods.ods_orders,dwd.dwd_order_detail
+dwd.dwd_order_detail,dws.dws_sales_daily
+dws.dws_sales_daily,ads.ads_sales_report
+ads.ads_sales_report,rpt.rpt_sales_summary
+rpt.rpt_sales_summary,ods.ods_orders
+ads.ads_sales_report,report.report_sales_daily
+report.report_sales_daily,report.report_sales_monthly
+qa.qa_members_raw,crm.crm_members
+crm.crm_members,dwd.dwd_member_detail
+dwd.dwd_member_detail,dws.dws_member_metrics
+dws.dws_member_metrics,ads.ads_member_report
+ads.ads_member_report,mart.mart_member_summary
+mart.mart_member_summary,crm.crm_members
+ads.ads_member_report,report.report_member_daily
+report.report_member_daily,report.report_member_monthly
